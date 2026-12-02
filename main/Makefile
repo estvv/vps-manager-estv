@@ -4,7 +4,7 @@ PROJECT_NAMES := $(notdir $(patsubst %/,%,$(dir $(wildcard $(TARGET_DIR)/*/Makef
 
 COMMANDS := pull up down down-v restart update backup status build build-no-cache
 
-INTERACTIVE := logs
+INTERACTIVE := logs logs-f restore deploy
 
 CYAN := \033[36m
 GREEN := \033[32m
